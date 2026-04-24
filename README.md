@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sumanth 👋
 
-<!--
-**sumanthshetty000/sumanthshetty000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring DevOps Engineer with hands-on experience in:
 
-Here are some ideas to get you started:
+- Jenkins CI/CD pipelines  
+- Docker containerization  
+- AWS EC2 deployment  
+- GitHub Webhook automation  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Featured Project:
+CI/CD Pipeline with Jenkins, Docker & AWS
+
+📫 Reach me: sumanth.shetty000@gmail.com
